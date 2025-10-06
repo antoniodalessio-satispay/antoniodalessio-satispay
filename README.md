@@ -3,9 +3,7 @@
 ## Hi there 👋
 
 This is my work github account.
-I work as a Senior Software Engineer at Satispay <a href="https://www.satispay.com" target="_blank">
-  <img src="satispay_logo.png" alt="Satispay" height="20" style="vertical-align: middle;">
-</a>.
+I work as a Senior Software Engineer at  <a href="https://www.satispay.com" target="_blank">Satispay</a> <img src="satispay_logo.png" alt="Satispay" height="20" style="vertical-align: middle;">.
 
 ### 🔗 Connect with me
 [![Personal GitHub](https://img.shields.io/badge/GitHub-Personal-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/antessio)
